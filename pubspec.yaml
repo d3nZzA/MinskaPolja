@@ -1,0 +1,54 @@
+name: minskapoljapp
+description: "MineSafe Navigator"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  #mapa
+  flutter_map: ^6.1.0
+
+  #GPS + distance
+  latlong2: ^0.9.0
+  geolocator: ^10.1.0
+
+  #notifikacije
+  flutter_local_notifications: ^17.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  #app icon generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+
+  uses-material-design: true
+
+  #assets
+  assets:
+    - assets/mine_polja.geojson
+    - assets/bih_granice.geojson
+    - assets/bih_granice2.geojson
+    - assets/images/logo.png
+
+#APP ICON
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: "assets/images/logo.png"
+
+  adaptive_icon_background: "#000000"
